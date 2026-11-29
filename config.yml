@@ -1,0 +1,25 @@
+# ---- Eternal Executioner ----
+hearts: 20            # max hearts while carrying the sword
+strength-level: 2     # Strength II while carrying
+aura-radius: 25       # gear abilities of other players are sealed inside this radius
+
+dash:
+  distance: 10        # blocks
+  cooldown: 3         # seconds (not in the original spec - stops dash spam)
+
+abilities:
+  final-execution:
+    cooldown: 600     # 10m
+    duration: 25      # freeze + self-nerf duration (seconds)
+    true-damage-hearts: 8
+    self-hearts: 4    # wielder is capped to this for the duration
+    range: 40
+    blocked-during-last-hope: false   # true = can't combo Last Hope to erase the drawback
+  eternal-domain:
+    cooldown: 300     # 5m
+    radius: 5
+    duration: 15      # NOT in the original spec - how long the ring stays up (seconds)
+    victim-hearts: 7  # max hearts for anyone inside
+  last-hope:
+    cooldown: 180     # 3m
+    duration: 30

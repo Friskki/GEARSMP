@@ -1,0 +1,14 @@
+name: GearSMP
+version: 1.0.0
+main: dev.gearsmp.GearSMP
+api-version: "1.21"
+description: Mythic gear for the Gear SMP
+commands:
+  gearsmp:
+    description: GearSMP admin command
+    usage: /gearsmp finale [player]
+    permission: gearsmp.admin
+permissions:
+  gearsmp.admin:
+    description: Spawn GearSMP gear
+    default: op

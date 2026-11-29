@@ -1,0 +1,12 @@
+Build the jar (pick one)
+
+A) No installs - GitHub Actions
+   1. Create a new GitHub repo, upload the CONTENTS of this folder (pom.xml, src/, .github/).
+   2. Open the Actions tab -> "Build GearSMP" -> wait ~1 min.
+   3. Download the "GearSMP-jar" artifact -> GearSMP-1.0.0.jar -> put it in your server's plugins/ folder.
+
+B) Locally
+   Install JDK 21 + Maven, then in this folder run:  mvn package
+   The jar is target/GearSMP-1.0.0.jar
+
+Also set the resource pack (GearSMP-ResourcePack.zip) in server.properties for the sword texture.
